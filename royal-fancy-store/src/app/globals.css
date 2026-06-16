@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #f6f7fb;
+  color: #12131a;
+}
+
+.dark body {
+  background: #0e1018;
+  color: #f7f8fb;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-royal-600 px-4 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-royal-700 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 transition hover:border-royal-300 hover:text-royal-700 dark:border-slate-700 dark:bg-slate-900 dark:text-white;
+  }
+
+  .input {
+    @apply w-full rounded-md border border-slate-200 bg-white px-3 py-3 text-sm outline-none transition focus:border-royal-500 focus:ring-2 focus:ring-royal-100 dark:border-slate-700 dark:bg-slate-900 dark:text-white;
+  }
+
+  .panel {
+    @apply rounded-lg border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-950;
+  }
+}
